@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"Tests\\Feature\\TugasKuFlowTest::test_guest_is_redirected_to_login_and_can_view_auth_pages":1.426,"Tests\\Feature\\TugasKuFlowTest::test_student_can_register_and_login_with_nim_or_email":0.626,"Tests\\Feature\\TugasKuFlowTest::test_full_task_lifecycle_across_beranda_detail_edit_and_kalender":1.331}}
